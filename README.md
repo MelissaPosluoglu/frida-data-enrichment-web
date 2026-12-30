@@ -80,6 +80,14 @@ flowchart TD
 
 The public demonstration showcases the interface and key interaction flows without requiring a local installation, account, API key or running backend. It uses synthetic example data and simulated responses.
 
+### Explore the demo
+
+1. Open the demonstration to view the FRIDA landing page.
+2. Select **Log in to demo** to start a simulated visitor session and go directly to the chat interface. No account, password or registration is required.
+3. Try the conversational interface and the available example workflows. Use **Home** to return to the landing page or **Reset demo** to start over with a fresh session.
+
+At the bottom of the landing page, the **Our team** section introduces the University of Stuttgart student team and the Fraunhofer project team. Select either team to view its members. The Fraunhofer logo and the accompanying link open the official [Fraunhofer Stuttgart website](https://www.stuttgart.fraunhofer.de/) in a new tab.
+
 | Functionality | Original full-stack application | Public web demonstration |
 | --- | --- | --- |
 | Conversational interface | AI-assisted retrieval | Scripted responses |
@@ -87,7 +95,7 @@ The public demonstration showcases the interface and key interaction flows witho
 | Scraping jobs | Backend-managed tasks | Local interaction simulation |
 | MedTech monitoring | Stored regulatory information | Synthetic examples |
 | Website comparison | Collected website versions | Illustrative snapshots |
-| Authentication | Backend authentication | Demo access |
+| Authentication | Backend authentication | One-click simulated visitor session |
 | Data persistence | Database and object storage | Temporary browser state |
 
 The demonstration is intended to illustrate the application's functionality and user experience. It does not perform live scraping, send requests to an AI provider or connect to a production database. Regulatory examples are illustrative, not authoritative regulatory, clinical or commercial information.
@@ -97,9 +105,10 @@ The demonstration is intended to illustrate the application's functionality and 
 The public web edition deliberately separates the portfolio interface from the original application infrastructure.
 
 - No exposed backend services or API credentials.
-- No production accounts or real authentication in the demonstration.
+- No production accounts or real authentication in the demonstration; the login button starts an in-memory demo session only.
 - No live AI-provider requests or scraping operations.
 - Synthetic example data and temporary demo state.
+- External navigation is disabled except for the fixed, official Fraunhofer Stuttgart link on the landing page.
 - Student identifiers and personal email addresses removed from the portfolio edition.
 
 The original local application also underwent authentication and API hardening, dependency reviews, secret scanning and integration smoke testing during portfolio preparation. These steps do not constitute a certification of production readiness.
